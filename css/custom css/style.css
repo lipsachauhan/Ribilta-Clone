@@ -1,0 +1,13 @@
+:root{
+    background: #f9f3e7;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+ .rob-700-13 {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+        }
